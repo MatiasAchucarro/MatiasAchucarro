@@ -1,55 +1,28 @@
-💫 Sobre mí:
+# Hola, soy Matias Achucarro
 
-👋 ¡Hola! Soy Matías
-Tengo 22 años y soy programador con una gran pasión por la tecnología y el desarrollo de software. Soy de Argentina y actualmente estoy estudiando la Licenciatura en Informática en la Universidad Nacional de Quilmes, la Tecnicatura en Programación en la UTN, y realizando el CBC en la UBA para la Licenciatura en Ciencia de la Computación.
+Desarrollador full stack junior de Buenos Aires. Soy técnico en programación y estudio la Tecnicatura Universitaria en Programación en la UTN.
 
-Mi entusiasmo por aprender y crecer en el mundo de la programación me impulsa a buscar constantemente nuevos desafíos y oportunidades para mejorar mis habilidades.
+Hago sitios y aplicaciones web para negocios. Busco un puesto de desarrollador junior, en Argentina o remoto, y proyectos freelance.
 
-🚀 ¿Qué me define?
+## Proyectos
 
-Curiosidad insaciable: siempre estoy explorando nuevas tecnologías y métodos para resolver problemas de forma innovadora.
+- **[CineMati](https://github.com/MatiasAchucarro/CineMati)**: catálogo de películas con registro, inicio de sesión y panel para agregar, editar y eliminar. React, C# .NET 8, Entity Framework y SQL Server.
+- **[Portafolio](https://portafolio-beige-seven-48.vercel.app)**: mi sitio personal, hecho con React.
+- **[Starknet Quest](https://github.com/lfglabs-dev/starknet.quest/pull/824)**: correcciones de interfaz en un proyecto de código abierto, aceptadas en 2024.
 
-Aprendizaje continuo: en cada proyecto busco adquirir algo nuevo y aplicarlo de manera práctica.
+### Trabajos con código privado
 
-Colaboración y crecimiento: disfruto trabajar en equipo y contribuir en proyectos que generen impacto real. Compartir conocimiento es clave para mi desarrollo profesional y personal.
+- **Tienda online de ropa infantil**: catálogo con talles y colores, pedidos por WhatsApp y panel de precios, stock y fotos. Next.js, React, TypeScript y PostgreSQL.
+- **Web para un taller de autoelevadores**: turnos, cuentas de usuario, facturación y administración. React, C# .NET 8 y SQL Server.
+- **Simulador de actas de tránsito**: práctica para capacitaciones, con corrección automática. React, Node.js, Express y PostgreSQL.
 
-🔧 Mis habilidades
+## Tecnologías
 
-Lenguajes de programación: JavaScript, React, Python, HTML, CSS, C# (.NET Entity Framework), SQL Server
+- **Frontend:** React, Next.js, JavaScript, TypeScript, HTML y CSS
+- **Backend:** C# .NET, Entity Framework, Node.js, Express y Python
+- **Bases de datos:** SQL Server y PostgreSQL
+- **Herramientas:** Git, GitHub y Postman
 
-Herramientas y tecnologías: Git, GitHub, Postman, Visual Studio, Visual Studio Code
+## Contacto
 
-Proyectos destacados:
-
-Lista de tareas: aplicación que permite agregar, tachar y eliminar tareas.
-
-ABM de películas: implementación completa de front-end, back-end y base de datos para la gestión de películas.
-
-🌟 ¿Qué busco?
-Estoy con ganas de sumarme a proyectos desafiantes donde pueda aplicar y expandir mis conocimientos. Busco oportunidades para colaborar con equipos talentosos y aportar al éxito de proyectos innovadores. Mi objetivo es seguir creciendo, asumir nuevos retos y marcar la diferencia en el mundo de la tecnología.
-
-Además, formo parte de Dojo Coding, donde estoy ampliando mis conocimientos en Web3 y aprendiendo Cairo.
-
-👉 Si buscás a alguien con actitud proactiva, entusiasmo y muchas ganas de aprender, no dudes en contactarme.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-achucarro-a94235233/)
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MatiasAchucarro&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MatiasAchucarro&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MatiasAchucarro&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MatiasAchucarro&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=MatiasAchucarro&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/matias-achucarro-a94235233/) · [Portafolio](https://portafolio-beige-seven-48.vercel.app)
